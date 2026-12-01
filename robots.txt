@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thesixflowers.vilanovailageltru.info/sitemap.xml
