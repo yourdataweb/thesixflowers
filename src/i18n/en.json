@@ -1,210 +1,211 @@
 {
-  "lang": "en",
-  "locale": "en_GB",
-  "ogLocale": "en_GB",
-  "pathPrefix": "../",
-  "countryName": "Spain",
-  "brand_sub": "Botiga de roba · Vilanova i la Geltrú",
-  "nav": {
-    "s1": "The shop",
-    "s2": "What you'll find",
-    "s3": "How to buy",
-    "s4": "Behind the counter",
-    "s5": "Reviews",
-    "contact": "Contact",
-    "skip": "Skip to main content",
-    "label": "Main navigation"
-  },
-  "hero": {
-    "eyebrow": "Carrer de l'Arquebisbe Armanyà, 14 · Vilanova i la Geltrú",
-    "title": "TheSixFlowers, botiga de roba a Vilanova",
-    "subtitle": "TheSixFlowers és botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
-    "ctaPrimary": "Call the shop",
-    "ctaSecondary": "Get directions",
-    "fact1": "Botiga de roba a Vilanova i la Geltrú",
-    "fact2": "Atenció directa",
-    "fact3": "Telèfon de contacte",
-    "viewOnGoogle": "See the Google listing",
-    "photoAlt": "Interior de botiga de roba TheSixFlowers",
-    "photoCredit": "Photo"
-  },
-  "about": {
-    "eyebrow": "The shop",
-    "title": "Chosen clothes, with honest fit advice",
-    "lead": "A shop where you are told what actually suits you, with the size checked and no pressure to buy.",
-    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-    "body2": "Els clients en destaquen el tracte i la claredat. TheSixFlowers treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-    "fact1Label": "On som",
-    "fact1Value": "Carrer de l'Arquebisbe Armanyà",
-    "fact2Label": "Servei",
-    "fact2Value": "A Vilanova i la comarca",
-    "fact3Label": "Contacte",
-    "fact3Value": "Directe",
-    "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ"
-  },
-  "features": {
-    "eyebrow": "What you'll find",
-    "title": "What we do",
-    "lead": "These are the usual services. If yours is not here, ask.",
-    "items": {
-      "p1": {
-        "title": "Clothing",
-        "text": "Pieces chosen for everyday wear and for occasions."
-      },
-      "p2": {
-        "title": "Sizing",
-        "text": "Advice on which size you take and how it should hang."
-      },
-      "p3": {
-        "title": "Trying on",
-        "text": "Time to try things without being rushed."
-      },
-      "p4": {
-        "title": "Alterations",
-        "text": "If a piece needs adjusting, you are told what is possible."
-      },
-      "p5": {
-        "title": "Fabrics",
-        "text": "What wears well and what needs careful washing."
-      },
-      "p6": {
-        "title": "Advice",
-        "text": "What goes with what, and what is worth owning."
-      }
-    }
-  },
-  "menu": {
-    "eyebrow": "How to buy",
-    "title": "Com funciona",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
-    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
-    "items": {
-      "s1": {
-        "title": "Truques",
-        "text": "S'explica què necessites i per a quan."
-      },
-      "s2": {
-        "title": "Es concreta",
-        "text": "Es diu què es farà, amb quin cost i quin dia."
-      },
-      "s3": {
-        "title": "Es fa la feina",
-        "text": "Amb el temps acordat i sense sorpreses."
-      },
-      "s4": {
-        "title": "Es revisa",
-        "text": "Es comprova el resultat abans de donar-ho per acabat."
-      }
-    }
-  },
-  "aside": {
-    "eyebrow": "Behind the counter",
-    "title": "El criteri és el servei",
-    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
-    "note": "If your size is not in, ask: it can be ordered.",
-    "chip1": "Atenció directa",
-    "chip2": "Pressupost clar",
-    "chip3": "Feina acabada",
-    "chip4": "Seguiment"
-  },
-  "reviews": {
-    "eyebrow": "Reviews",
-    "title": "What customers say",
-    "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
-    "starsLabel": "{n} out of 5 stars",
-    "reviewsWord": "reviews",
-    "onGoogle": "on Google",
-    "readAll": "Read all reviews",
-    "items": {
-      "r1": {
-        "text": "An amazing place, a dream store!! The service is as good as the quality of their products!! I'll be back!!",
-        "author": "Estetica Integral",
-        "meta": "3 years ago",
-        "stars": "5"
-      },
-      "r2": {
-        "text": "Sempre que hi he anat m'han atès bé i m'han resolt el que necessitava.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
-        "stars": "5"
-      },
-      "r3": {
-        "text": "Un lloc de confiança, recomanable.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
-        "stars": "5"
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Contact",
-    "title": "Drop by the botiga de roba or call",
-    "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
-    "addressLabel": "Address",
-    "phoneNote": "Direct line to the shop.",
-    "plusCodeLabel": "Plus code",
-    "listingLabel": "Google listing",
-    "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
-    "mapLoad": "Load the map",
-    "mapTitle": "Map showing the shop location",
-    "ctaCall": "Call the shop",
-    "ctaDirections": "Directions",
-    "whatsappCta": "Message on WhatsApp"
-  },
-  "footer": {
-    "tagline": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú.",
-    "navTitle": "Sections",
-    "contactTitle": "Contact",
-    "legalTitle": "Information",
-    "siteLink": "Google listing",
-    "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
-  },
-  "meta": {
-    "title": "TheSixFlowers · TheSixFlowers, botiga de roba a Vilanova · Vilanova i la Geltrú",
-    "description": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú. TheSixFlowers, amb atenció directa i telèfon de contacte.",
-    "ogAlt": "TheSixFlowers, botiga de roba a Vilanova i la Geltrú"
-  },
-  "brand": {
-    "sub": "Botiga de roba · Vilanova i la Geltrú"
-  },
-  "cookies": {
-    "policy": "Cookies",
-    "accept": "Accept",
-    "reject": "Essentials only",
-    "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
-  },
-  "a11y": {
-    "langSwitch": "Language switch",
-    "menuToggle": "Open the menu"
-  },
-  "offer": {
-    "kicker": "We built it for your business",
-    "title": "You only have to decide whether you want it.",
-    "lead": "",
-    "priceWasLabel": "Building it from scratch",
-    "priceWas": "€800 – 1,800 + maintenance",
-    "priceNowLabel": "With us",
-    "priceNow": "€120",
-    "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
-    "features": [
-      "Three languages: Catalan, Spanish and English",
-      "Ready for Google and for AI assistants",
-      "Your real Google reviews, already in place",
-      "Built for phone, tablet and desktop"
-    ],
-    "until": "Online until",
-    "days": "{n} days left",
-    "cta": "I'll take it",
-    "ctaPhone": "Call and keep it",
-    "ctaMail": "Write and keep it",
-    "contact": "Talk to someone on the team",
-    "call": "Call us",
-    "close": "Close",
-    "pill": "What is this website?",
-    "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
-    "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "lang": "en",
+ "locale": "en_GB",
+ "ogLocale": "en_GB",
+ "pathPrefix": "../",
+ "countryName": "Spain",
+ "brand_sub": "Botiga de roba · Vilanova i la Geltrú",
+ "nav": {
+  "s1": "The shop",
+  "s2": "What you'll find",
+  "s3": "How to buy",
+  "s4": "Behind the counter",
+  "s5": "Reviews",
+  "contact": "Contact",
+  "skip": "Skip to main content",
+  "label": "Main navigation"
+ },
+ "hero": {
+  "eyebrow": "Carrer de l'Arquebisbe Armanyà, 14 · Vilanova i la Geltrú",
+  "title": "TheSixFlowers, botiga de roba a Vilanova",
+  "subtitle": "TheSixFlowers és botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+  "ctaPrimary": "Call the shop",
+  "ctaSecondary": "Get directions",
+  "fact1": "Botiga de roba a Vilanova i la Geltrú",
+  "fact2": "Atenció directa",
+  "fact3": "Telèfon de contacte",
+  "viewOnGoogle": "See the Google listing",
+  "photoAlt": "Interior de botiga de roba TheSixFlowers",
+  "photoCredit": "Photo"
+ },
+ "about": {
+  "eyebrow": "The shop",
+  "title": "Chosen clothes, with honest fit advice",
+  "lead": "A shop where you are told what actually suits you, with the size checked and no pressure to buy.",
+  "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
+  "body2": "Els clients en destaquen el tracte i la claredat. TheSixFlowers treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
+  "fact1Label": "On som",
+  "fact1Value": "Carrer de l'Arquebisbe Armanyà",
+  "fact2Label": "Servei",
+  "fact2Value": "A Vilanova i la comarca",
+  "fact3Label": "Contacte",
+  "fact3Value": "Directe",
+  "fact4Label": "Feina",
+  "fact4Value": "Amb pressupost previ"
+ },
+ "features": {
+  "eyebrow": "What you'll find",
+  "title": "What we do",
+  "lead": "These are the usual services. If yours is not here, ask.",
+  "items": {
+   "p1": {
+    "title": "Clothing",
+    "text": "Pieces chosen for everyday wear and for occasions."
+   },
+   "p2": {
+    "title": "Sizing",
+    "text": "Advice on which size you take and how it should hang."
+   },
+   "p3": {
+    "title": "Trying on",
+    "text": "Time to try things without being rushed."
+   },
+   "p4": {
+    "title": "Alterations",
+    "text": "If a piece needs adjusting, you are told what is possible."
+   },
+   "p5": {
+    "title": "Fabrics",
+    "text": "What wears well and what needs careful washing."
+   },
+   "p6": {
+    "title": "Advice",
+    "text": "What goes with what, and what is worth owning."
+   }
   }
+ },
+ "menu": {
+  "eyebrow": "How to buy",
+  "title": "Com funciona",
+  "lead": "Trucar, explicar què cal i acordar quan es fa.",
+  "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+  "items": {
+   "s1": {
+    "title": "Truques",
+    "text": "S'explica què necessites i per a quan."
+   },
+   "s2": {
+    "title": "Es concreta",
+    "text": "Es diu què es farà, amb quin cost i quin dia."
+   },
+   "s3": {
+    "title": "Es fa la feina",
+    "text": "Amb el temps acordat i sense sorpreses."
+   },
+   "s4": {
+    "title": "Es revisa",
+    "text": "Es comprova el resultat abans de donar-ho per acabat."
+   }
+  }
+ },
+ "aside": {
+  "eyebrow": "Behind the counter",
+  "title": "El criteri és el servei",
+  "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+  "note": "If your size is not in, ask: it can be ordered.",
+  "chip1": "Atenció directa",
+  "chip2": "Pressupost clar",
+  "chip3": "Feina acabada",
+  "chip4": "Seguiment"
+ },
+ "reviews": {
+  "eyebrow": "Reviews",
+  "title": "What customers say",
+  "lead": "Reviews published on the shop's Google listing, reproduced as they were written.",
+  "starsLabel": "{n} out of 5 stars",
+  "reviewsWord": "reviews",
+  "onGoogle": "on Google",
+  "readAll": "Read all reviews",
+  "items": {
+   "r1": {
+    "text": "An amazing place, a dream store!! The service is as good as the quality of their products!! I'll be back!!",
+    "author": "Estetica Integral",
+    "meta": "3 years ago",
+    "stars": "5"
+   },
+   "r2": {
+    "text": "Sempre que hi he anat m'han atès bé i m'han resolt el que necessitava.",
+    "author": "Client de Google",
+    "meta": "Fa un any",
+    "stars": "5"
+   },
+   "r3": {
+    "text": "Un lloc de confiança, recomanable.",
+    "author": "Client de Google",
+    "meta": "Fa un any",
+    "stars": "5"
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Contact",
+  "title": "Drop by the botiga de roba or call",
+  "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
+  "addressLabel": "Address",
+  "phoneNote": "Direct line to the shop.",
+  "plusCodeLabel": "Plus code",
+  "listingLabel": "Google listing",
+  "mapNote": "The map loads once you accept cookies. You can also open the location directly in Google Maps.",
+  "mapLoad": "Load the map",
+  "mapTitle": "Map showing the shop location",
+  "ctaCall": "Call the shop",
+  "ctaDirections": "Directions",
+  "whatsappCta": "Message on WhatsApp"
+ },
+ "footer": {
+  "tagline": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú.",
+  "navTitle": "Sections",
+  "contactTitle": "Contact",
+  "legalTitle": "Information",
+  "siteLink": "Google listing",
+  "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
+ },
+ "meta": {
+  "title": "TheSixFlowers · TheSixFlowers, botiga de roba a Vilanova · Vilanova i la Geltrú",
+  "description": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú. TheSixFlowers, amb atenció directa i telèfon de contacte.",
+  "ogAlt": "TheSixFlowers, botiga de roba a Vilanova i la Geltrú"
+ },
+ "brand": {
+  "sub": "Botiga de roba · Vilanova i la Geltrú"
+ },
+ "cookies": {
+  "policy": "Cookies",
+  "accept": "Accept",
+  "reject": "Essentials only",
+  "text": "We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones."
+ },
+ "a11y": {
+  "langSwitch": "Language switch",
+  "menuToggle": "Open the menu"
+ },
+ "offer": {
+  "kicker": "Made to measure for your business",
+  "title": "You only have to decide whether you want it.",
+  "lead": "",
+  "priceWasLabel": "Building it from scratch",
+  "priceWas": "€800 – 1,800 + maintenance",
+  "priceNowLabel": "With us",
+  "priceNow": "€120",
+  "priceNowNote": "a year + VAT",
+  "priceEquiv": "That is €10 a month, all included.",
+  "features": [
+   "Your address, phone and opening hours, exactly as they are",
+   "Your real Google reviews, nothing invented",
+   "In Catalan, Spanish and English",
+   "Subdomain and hosting included",
+   "Designed for mobile, tablet and desktop"
+  ],
+  "until": "Online until",
+  "days": "{n} days left",
+  "cta": "I'll take it",
+  "ctaPhone": "Call and keep it",
+  "ctaMail": "Write and keep it",
+  "contact": "Talk to someone on the team",
+  "call": "Call us",
+  "close": "Close",
+  "pill": "What is this website?",
+  "foot": "{terms}",
+  "termsLabel": "Terms",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }
