@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Carrer de l'Arquebisbe Armanyà, 14 · Vilanova i la Geltrú",
     "title": "TheSixFlowers, botiga de roba a Vilanova",
-    "subtitle": "TheSixFlowers és botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "subtitle": "TheSixFlowers és botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, , a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Trucar a la botiga",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Botiga de roba a Vilanova i la Geltrú",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú.",
+    "tagline": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, , Vilanova i la Geltrú.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "TheSixFlowers · TheSixFlowers, botiga de roba a Vilanova · Vilanova i la Geltrú",
-    "description": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú. TheSixFlowers, amb atenció directa i telèfon de contacte.",
+    "description": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, , Vilanova i la Geltrú. TheSixFlowers, amb atenció directa i telèfon de contacte.",
     "ogAlt": "TheSixFlowers, botiga de roba a Vilanova i la Geltrú"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

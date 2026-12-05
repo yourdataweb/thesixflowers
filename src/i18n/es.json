@@ -4,7 +4,7 @@
   "ogLocale": "es_ES",
   "pathPrefix": "../",
   "countryName": "España",
-  "brand_sub": "Botiga de roba · Vilanova i la Geltrú",
+  "brand_sub": "Tienda de ropa · Vilanova i la Geltrú",
   "nav": {
     "s1": "La tienda",
     "s2": "Qué encontrarás",
@@ -17,31 +17,31 @@
   },
   "hero": {
     "eyebrow": "Carrer de l'Arquebisbe Armanyà, 14 · Vilanova i la Geltrú",
-    "title": "TheSixFlowers, botiga de roba a Vilanova",
-    "subtitle": "TheSixFlowers és botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "title": "TheSixFlowers, tienda de ropa en Vilanova",
+    "subtitle": "TheSixFlowers es tienda de ropa en Carrer de l'Arquebisbe Armanyà, 14, , en Vilanova i la Geltrú. Atención directa, sin intermediarios.",
     "ctaPrimary": "Llamar a la tienda",
     "ctaSecondary": "Cómo llegar",
-    "fact1": "Botiga de roba a Vilanova i la Geltrú",
-    "fact2": "Atenció directa",
-    "fact3": "Telèfon de contacte",
+    "fact1": "Tienda de ropa en Vilanova i la Geltrú",
+    "fact2": "Atención directa",
+    "fact3": "Teléfono de contacto",
     "viewOnGoogle": "Ver la ficha en Google",
-    "photoAlt": "Interior de botiga de roba TheSixFlowers",
+    "photoAlt": "Interior de tienda de ropa TheSixFlowers",
     "photoCredit": "Foto"
   },
   "about": {
     "eyebrow": "La tienda",
     "title": "Ropa elegida, con consejo de talla",
     "lead": "Una tienda donde te dicen qué te queda bien de verdad, con la talla comprobada y sin prisas para comprar.",
-    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-    "body2": "Els clients en destaquen el tracte i la claredat. TheSixFlowers treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-    "fact1Label": "On som",
+    "body1": "Lo que se hace aquí se hace con quien lo necesita delante: se escucha qué hace falta, se dice qué se puede hacer y se trabaja con el tiempo que necesita cada caso.",
+    "body2": "Los clientes destacan el trato y la claridad. TheSixFlowers trabaja en Vilanova i la Geltrú y en la comarca del Garraf.",
+    "fact1Label": "Dónde estamos",
     "fact1Value": "Carrer de l'Arquebisbe Armanyà",
-    "fact2Label": "Servei",
-    "fact2Value": "A Vilanova i la comarca",
-    "fact3Label": "Contacte",
-    "fact3Value": "Directe",
-    "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ",
+    "fact2Label": "Servicio",
+    "fact2Value": "En Vilanova y la comarca",
+    "fact3Label": "Contacto",
+    "fact3Value": "Directo",
+    "fact4Label": "Trabajo",
+    "fact4Value": "Con presupuesto previo",
     "illustrationAlt": "Ilustración de una tienda con estanterías llenas y un mostrador"
   },
   "features": {
@@ -77,37 +77,37 @@
   },
   "menu": {
     "eyebrow": "Cómo comprar",
-    "title": "Com funciona",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
-    "note": "Si és urgent, digues-ho en trucar: es pot prioritzar.",
+    "title": "Cómo funciona",
+    "lead": "Llamar, explicar qué hace falta y acordar cuándo se hace.",
+    "note": "Si es urgente, dilo al llamar: se puede priorizar.",
     "items": {
       "s1": {
-        "title": "Truques",
-        "text": "S'explica què necessites i per a quan."
+        "title": "Llamas",
+        "text": "Se explica qué necesitas y para cuándo."
       },
       "s2": {
-        "title": "Es concreta",
-        "text": "Es diu què es farà, amb quin cost i quin dia."
+        "title": "Se concreta",
+        "text": "Se dice qué se hará, con qué coste y qué día."
       },
       "s3": {
-        "title": "Es fa la feina",
-        "text": "Amb el temps acordat i sense sorpreses."
+        "title": "Se hace el trabajo",
+        "text": "Con el tiempo acordado y sin sorpresas."
       },
       "s4": {
-        "title": "Es revisa",
-        "text": "Es comprova el resultat abans de donar-ho per acabat."
+        "title": "Se revisa",
+        "text": "Se comprueba el resultado antes de darlo por terminado."
       }
     }
   },
   "aside": {
     "eyebrow": "Detrás del mostrador",
-    "title": "El criteri és el servei",
-    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "title": "El criterio es el servicio",
+    "text": "La diferencia entre un servicio y un buen servicio es el criterio: saber qué conviene a cada caso y decirlo claramente, sin vender más de lo necesario.",
     "note": "Si no encuentras la talla, pregúntalo: se puede encargar.",
-    "chip1": "Atenció directa",
-    "chip2": "Pressupost clar",
-    "chip3": "Feina acabada",
-    "chip4": "Seguiment"
+    "chip1": "Atención directa",
+    "chip2": "Presupuesto claro",
+    "chip3": "Trabajo acabado",
+    "chip4": "Seguimiento"
   },
   "reviews": {
     "eyebrow": "Opiniones",
@@ -125,23 +125,23 @@
         "stars": "5"
       },
       "r2": {
-        "text": "Sempre que hi he anat m'han atès bé i m'han resolt el que necessitava.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
+        "text": "Siempre que he ido me han atendido bien y me han resuelto lo que necesitaba.",
+        "author": "Cliente de Google",
+        "meta": "Hace un año",
         "stars": "5"
       },
       "r3": {
-        "text": "Un lloc de confiança, recomanable.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
+        "text": "Un lugar de confianza, recomendable.",
+        "author": "Cliente de Google",
+        "meta": "Hace un año",
         "stars": "5"
       }
     }
   },
   "contact": {
     "eyebrow": "Contacto",
-    "title": "Pasa por la botiga de roba o llama",
-    "lead": "El telèfon és la via més ràpida per resoldre un dubte o demanar hora.",
+    "title": "Pasa por la tienda de ropa o llama",
+    "lead": "El teléfono es la vía más rápida para resolver una duda o pedir cita.",
     "addressLabel": "Dirección",
     "phoneNote": "Llamada directa a la tienda.",
     "plusCodeLabel": "Plus code",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escribir por WhatsApp"
   },
   "footer": {
-    "tagline": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú.",
+    "tagline": "Tienda de ropa en Carrer de l'Arquebisbe Armanyà, 14, , Vilanova i la Geltrú.",
     "navTitle": "Secciones",
     "contactTitle": "Contacto",
     "legalTitle": "Información",
@@ -162,12 +162,12 @@
     "legal": "Este sitio solo usa cookies analíticas, y solo si las aceptas. No hay publicidad ni perfiles de visitantes."
   },
   "meta": {
-    "title": "TheSixFlowers · TheSixFlowers, botiga de roba a Vilanova · Vilanova i la Geltrú",
-    "description": "Botiga de roba a Carrer de l'Arquebisbe Armanyà, 14, Vilanova i la Geltrú. TheSixFlowers, amb atenció directa i telèfon de contacte.",
-    "ogAlt": "TheSixFlowers, botiga de roba a Vilanova i la Geltrú"
+    "title": "TheSixFlowers · TheSixFlowers, tienda de ropa en Vilanova · Vilanova i la Geltrú",
+    "description": "Tienda de ropa en Carrer de l'Arquebisbe Armanyà, 14, , Vilanova i la Geltrú. TheSixFlowers, con atención directa y teléfono de contacto.",
+    "ogAlt": "TheSixFlowers, tienda de ropa en Vilanova i la Geltrú"
   },
   "brand": {
-    "sub": "Botiga de roba · Vilanova i la Geltrú"
+    "sub": "Tienda de ropa · Vilanova i la Geltrú"
   },
   "cookies": {
     "policy": "Cookies",
@@ -188,7 +188,7 @@
     "priceNowLabel": "Con nosotros",
     "priceNow": "120 €",
     "priceNowNote": "al año + IVA",
-    "priceEquiv": "Son 10 € al mes, todo incluido.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomas: catalán, castellano e inglés",
       "Preparada para Google y para los asistentes de IA",
@@ -206,6 +206,6 @@
     "pill": "¿Qué pasa con esta web?",
     "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
     "termsLabel": "Condiciones",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
